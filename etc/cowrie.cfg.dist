@@ -26,7 +26,7 @@
 # environment
 #
 # (default: svr04)
-hostname = svr04
+hostname = bm-node-012 
 
 
 # Directory where to save log files in.
@@ -131,7 +131,7 @@ logtype = rotating
 # The special value `system` will let Cowrie use the system time zone
 # `system` is not recommended because you will need to deal with daylight
 # savings time and other special cases yourself when analysing the logs.
-timezone = UTC
+timezone = EST 
 
 # Custom prompt
 # By default, Cowrie creates a shell prompt like: root@svr03:~#
@@ -185,15 +185,15 @@ timezone = UTC
 # a user login after a random number of attempts.
 # It will also cache username/password combinations that allow login.
 #
-auth_class = UserDB
+# auth_class = UserDB
 
 # When AuthRandom is used also set the
 #  auth_class_parameters: <min try>, <max try>, <maxcache>
 #  for example: 2, 5, 10 = allows access after randint(2,5) attempts
 #  and cache 10 combinations.
 #
-#auth_class = AuthRandom
-#auth_class_parameters = 2, 5, 10
+auth_class = AuthRandom
+auth_class_parameters = 2, 5, 10
 
 
 [backend_pool]
@@ -703,7 +703,7 @@ auth_keyboard_interactive_enabled = false
 [telnet]
 
 # Enable Telnet support, disabled by default
-enabled = false
+enabled = true 
 
 # Endpoint to listen on for incoming Telnet connections.
 # See https://twistedmatrix.com/documents/current/core/howto/endpoints.html#servers
