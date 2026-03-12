@@ -6,12 +6,10 @@ volumes:
 services:
   cowrie:
     restart: always
-    build:
-      context: ..
-      dockerfile: docker/Dockerfile
+    image: cowrie:1ce01611
     ports:
       - "2222:2222"
       - "2223:2223"
     volumes:
-      - cowrie-etc:/cowrie/cowrie-git/etc
-      - cowrie-var:/cowrie/cowrie-git/var
+      - ../etc:/cowrie/cowrie-git/etc
+      - ../var:/cowrie/cowrie-git/var
